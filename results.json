@@ -1,0 +1,120 @@
+{
+  "org": "floo-org",
+  "app": "burst-bench",
+  "execs_run": 0,
+  "steps": {
+    "create_pp1220-alpha": {
+      "wall_s": 1.176,
+      "rc": 0
+    },
+    "create_pp1220-beta": {
+      "wall_s": 1.17,
+      "rc": 0
+    },
+    "create_pp1220-gamma": {
+      "wall_s": 1.091,
+      "rc": 0
+    },
+    "list_shared": {
+      "tag": "task=tag-fleet-guide",
+      "wall_s": 1.318,
+      "rc": 0,
+      "count": 3,
+      "names": [
+        "pp1220-alpha",
+        "pp1220-beta",
+        "pp1220-gamma"
+      ]
+    },
+    "list_tenant_alpha": {
+      "tag": "tenant=alpha",
+      "wall_s": 1.387,
+      "rc": 0,
+      "count": 2,
+      "names": [
+        "pp1220-alpha",
+        "pp1220-gamma"
+      ]
+    },
+    "list_stage_intake": {
+      "tag": "stage=intake",
+      "wall_s": 1.403,
+      "rc": 0,
+      "count": 2,
+      "names": [
+        "pp1220-alpha",
+        "pp1220-beta"
+      ]
+    },
+    "retag_beta": {
+      "wall_s": 1.026,
+      "rc": 0
+    },
+    "list_stage_intake_after": {
+      "tag": "stage=intake",
+      "wall_s": 1.288,
+      "rc": 0,
+      "count": 1,
+      "names": [
+        "pp1220-alpha"
+      ]
+    },
+    "list_stage_done": {
+      "tag": "stage=done",
+      "wall_s": 1.479,
+      "rc": 0,
+      "count": 1,
+      "names": [
+        "pp1220-beta"
+      ]
+    },
+    "clear_gamma": {
+      "wall_s": 1.203,
+      "rc": 0
+    },
+    "list_shared_after_clear": {
+      "tag": "task=tag-fleet-guide",
+      "wall_s": 1.548,
+      "rc": 0,
+      "count": 2,
+      "names": [
+        "pp1220-alpha",
+        "pp1220-beta"
+      ]
+    },
+    "list_tenant_alpha_after_clear": {
+      "tag": "tenant=alpha",
+      "wall_s": 1.706,
+      "rc": 0,
+      "count": 1,
+      "names": [
+        "pp1220-alpha"
+      ]
+    },
+    "duplicate_name": {
+      "wall_s": 1.119,
+      "rc": 1,
+      "error": "{'code': 'SANDBOX_ALREADY_EXISTS', 'message': \"Sandbox with name 'pp1220-alpha' already exists\"}",
+      "created_id": null
+    },
+    "terminate_pp1220-alpha": {
+      "wall_s": 1.101,
+      "rc": 0
+    },
+    "terminate_pp1220-beta": {
+      "wall_s": 0.985,
+      "rc": 0
+    },
+    "terminate_pp1220-gamma": {
+      "wall_s": 0.883,
+      "rc": 0
+    },
+    "final_list_shared": {
+      "tag": "task=tag-fleet-guide",
+      "wall_s": 1.402,
+      "rc": 0,
+      "count": 0,
+      "names": []
+    }
+  }
+}
